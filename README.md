@@ -1,6 +1,8 @@
 # 3D Population World Globe
 
 Visualización interactiva en 3D de la distribución de la población mundial utilizando datos geoespaciales y representaciones esféricas.
+
+
 <img width="400" height="400" alt="globo_girando (1)" src="https://github.com/user-attachments/assets/0b804b7e-fef2-4c69-8ca0-282f58f20a24" />
 
 
